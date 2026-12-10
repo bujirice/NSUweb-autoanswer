@@ -9,4 +9,4 @@ https://study.nsu.edu.cn/index
 
 功能介绍
 
-接入deepseek api后点击自动答题会帮助你填空
+接入deepseek api后点击自动答题会帮助你填空，选择
