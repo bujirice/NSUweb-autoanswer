@@ -1,7 +1,7 @@
 # NSUweb-autoanswer
 帮助完成web端的测验，接入deepseek api
 
-可能和东软有关
+可能和成都东软有关
 
 https://study.nsu.edu.cn/index
 
