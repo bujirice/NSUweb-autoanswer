@@ -1,4 +1,4 @@
-# NSUweb-auto-answer
+# NSUweb-autoanswer
 帮助完成web端的测验，接入deepseek api
 
 https://study.nsu.edu.cn/index
